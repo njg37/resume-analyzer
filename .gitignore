@@ -1,0 +1,71 @@
+# 🔹 Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# 🔹 Virtual Environment (VERY IMPORTANT)
+
+venv/
+.env/
+.env.*
+
+# 🔹 VS Code settings
+
+.vscode/
+
+# 🔹 PyCharm
+
+.idea/
+
+# 🔹 OS files
+
+.DS_Store
+Thumbs.db
+
+# 🔹 Logs
+
+*.log
+
+# 🔹 Database (if you use later)
+
+*.sqlite3
+
+# 🔹 Model files (IMPORTANT for ML)
+
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# 🔹 Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# 🔹 Uploaded files (your resume uploads)
+
+uploads/
+
+# 🔹 Temporary files
+
+*.tmp
+*.temp
+
+# 🔹 Environment variables
+
+.env
+
+# 🔹 Build / dist
+
+build/
+dist/
+*.egg-info/
+
+# 🔹 Coverage reports
+
+.coverage
+htmlcov/
+
+# 🔹 FastAPI cache (optional)
+
+*.db
